@@ -1,0 +1,8 @@
+node_modules/
+dist/
+exports/
+firebase_export_*/
+*serviceAccount*.json
+*service-account*.json
+*.pem
+.DS_Store
